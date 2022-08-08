@@ -1,3 +1,8 @@
+**1.2.1 2022/08/07**
+
+Fixed [Defect #2](https://github.com/pvisionjp/redsync/issues/2#issue-1331020491)
+- Disable the synching of the Custom Fields from Trello to Redmine in the Advanced Setting screen when JsonP enabled
+
 **1.2.0 2022/08/07**
 
 Support the access to Redmine without CORS.

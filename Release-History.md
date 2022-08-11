@@ -1,6 +1,9 @@
+**1.2.2 2022/08/11**
+Improve the Custom Field Syncing
+
 **1.2.1 2022/08/08**
 
-Fixed [Defect #2](https://github.com/pvisionjp/redsync/issues/2#issue-1331020491)
+Fix [Defect #2](https://github.com/pvisionjp/redsync/issues/2#issue-1331020491)
 - Disable the Custom Fields Syncing from Trello to Redmine in the Advanced Setting screen when JsonP enabled
 
 **1.2.0 2022/08/07**

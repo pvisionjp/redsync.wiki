@@ -4,7 +4,7 @@ Support the List sorting by Issue's priority
 
 **1.2.2 2022/08/11**
 
-Improve the Custom Field syncing
+Improve the performance of the Custom Field syncing
 
 **1.2.1 2022/08/08**
 

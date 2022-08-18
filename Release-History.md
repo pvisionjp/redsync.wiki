@@ -1,9 +1,14 @@
+**1.3.1 2022/08/18**
+
+Fix [Defect #3](https://github.com/pvisionjp/redsync/issues/3)
+- Archive the card for the deleted issue or move it to the list for archive
+
 **1.3.0 2022/08/13**
 
 Support the List sorting by Issue's priority
 
-* [User Guide (En)](https://pvision.jp/apps/2022/03/17/redsync-power-up/#user-guide-en-sort-list)
-* [User Guide (Ja)](https://pvision.jp/apps/2022/03/24/redsync-power-up-jp/#user-guide-ja-sort-list-by-priority)
+- [User Guide (En)](https://pvision.jp/apps/2022/03/17/redsync-power-up/#user-guide-en-sort-list)
+- [User Guide (Ja)](https://pvision.jp/apps/2022/03/24/redsync-power-up-jp/#user-guide-ja-sort-list-by-priority)
 
 **1.2.2 2022/08/11**
 

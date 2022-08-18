@@ -2,9 +2,8 @@
 
 Support the List sorting by Issue's priority
 
-[User Guide (En)](https://pvision.jp/apps/2022/03/17/redsync-power-up/#user-guide-en-sort-list)
-
-[User Guide (Ja)](https://pvision.jp/apps/2022/03/24/redsync-power-up-jp/#user-guide-ja-sort-list-by-priority)
+* [User Guide (En)](https://pvision.jp/apps/2022/03/17/redsync-power-up/#user-guide-en-sort-list)
+* [User Guide (Ja)](https://pvision.jp/apps/2022/03/24/redsync-power-up-jp/#user-guide-ja-sort-list-by-priority)
 
 **1.2.2 2022/08/11**
 

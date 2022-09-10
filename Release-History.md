@@ -1,4 +1,5 @@
 **1.4.0 2022/09/10**
+
 Support the time reporting from a card
 
 Fix [Defect #4](https://github.com/pvisionjp/redsync/issues/4)

@@ -1,3 +1,15 @@
+**1.4.0 2022/09/10**
+Support the time reporting from a card
+
+Fix [Defect #4](https://github.com/pvisionjp/redsync/issues/4)
+- Disable the custom fields for objects other than issues
+
+Fix [Defect #5](https://github.com/pvisionjp/redsync/issues/5)
+- Update the user guide to ask users not to select custom fields that are not assigned to the current project
+
+Fix [Defect #6](https://github.com/pvisionjp/redsync/issues/6)
+- Sync custom field from Redmine to Trell even when JSONP enabled
+
 **1.3.1 2022/08/18**
 
 Fix [Defect #3](https://github.com/pvisionjp/redsync/issues/3)

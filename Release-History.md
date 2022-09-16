@@ -1,3 +1,7 @@
+**1.5.0 2022/09/17**
+
+Support RedSync Proxy
+
 **1.4.0 2022/09/10**
 
 Support the time reporting from a card

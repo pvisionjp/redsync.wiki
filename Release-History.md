@@ -1,3 +1,7 @@
+**1.6.0 2022/09/19**
+
+Support to include Issue ID to Card's title.
+
 **1.5.0 2022/09/17**
 
 Support RedSync Proxy

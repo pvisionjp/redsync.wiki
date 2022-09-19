@@ -42,7 +42,7 @@ Fix [Defect #2](https://github.com/pvisionjp/redsync/issues/2#issue-1331020491)
 
 **1.2.0 2022/08/07**
 
-Support the access to Redmine without CORS.
+Support the access to Redmine without CORS
 - Use JsonP API
 - Only Redmine to Trello syncing
 

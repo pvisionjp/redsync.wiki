@@ -1,3 +1,8 @@
+**1.7.0 2022/0926**
+
+- Add links in the Settings to the user guide
+- Add a Spinner to the Settings for initial loading ...
+
 **1.6.0 2022/09/19**
 
 Support to include Issue ID to Card's title.

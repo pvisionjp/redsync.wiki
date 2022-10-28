@@ -1,4 +1,4 @@
-**1.7.0 2022/0926**
+**1.7.0 2022/09/26**
 
 - Add links in the Settings to the user guide
 - Add a Spinner to the Settings for initial loading ...

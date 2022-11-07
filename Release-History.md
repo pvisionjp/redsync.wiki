@@ -1,3 +1,15 @@
+**1.9.1 2022/11/07**
+
+- Fix [Defect #10](https://github.com/pvisionjp/redsync/issues/9)
+  - Wrong Presentation of Gantt Chart
+
+**1.9.0 2022/11/07**
+
+- Fix [Defect #9](https://github.com/pvisionjp/redsync/issues/9)
+  - Board menu for Gantt not displayed for none Admin user
+- Fix [Defect #8](https://github.com/pvisionjp/redsync/issues/8)
+  - Board menus displayed in browser's locale
+
 **1.8.0 2022/11/03**
 
 - Support Gantt chart display

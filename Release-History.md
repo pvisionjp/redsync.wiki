@@ -1,6 +1,11 @@
+**1.9.2 2022/11/07**
+
+- Fix [Defect #11](https://github.com/pvisionjp/redsync/issues/11)
+  - Popover not displayed on Gantt bars
+
 **1.9.1 2022/11/07**
 
-- Fix [Defect #10](https://github.com/pvisionjp/redsync/issues/9)
+- Fix [Defect #10](https://github.com/pvisionjp/redsync/issues/10)
   - Wrong Presentation of Gantt Chart
 
 **1.9.0 2022/11/07**

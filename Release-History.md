@@ -1,3 +1,7 @@
+**1.10.0 2022/11/10**
+
+- Support labels on Gantt bars
+
 **1.9.2 2022/11/08**
 
 - Fix [Defect #11](https://github.com/pvisionjp/redsync/issues/11)

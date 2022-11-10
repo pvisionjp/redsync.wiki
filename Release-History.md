@@ -1,3 +1,7 @@
+**1.10.1 2022/11/11**
+
+- Add more security protection (re-build only)
+
 **1.10.0 2022/11/10**
 
 - Support labels on Gantt bars
@@ -10,14 +14,14 @@
 **1.9.1 2022/11/07**
 
 - Fix [Defect #10](https://github.com/pvisionjp/redsync/issues/10)
-  - Wrong Presentation of Gantt Chart
+  - Wrong Presentation of the Gantt Chart
 
 **1.9.0 2022/11/07**
 
 - Fix [Defect #9](https://github.com/pvisionjp/redsync/issues/9)
-  - Board menu for Gantt not displayed for none Admin user
+  - Board menu for Gantt is not displayed for the none Admin user
 - Fix [Defect #8](https://github.com/pvisionjp/redsync/issues/8)
-  - Board menus displayed in browser's locale
+  - Board menus displayed in the browser's locale
 
 **1.8.0 2022/11/03**
 

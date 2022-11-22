@@ -1,6 +1,6 @@
 **1.11.0 2022/11/22**
 
-- Improve the Gantt chart presentation
+- Improve the Gantt chart presentation (additional grid lines for dates)
 
 **1.10.1 2022/11/11**
 

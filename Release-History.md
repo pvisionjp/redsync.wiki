@@ -1,4 +1,4 @@
-**1.11.1 2022/11/22**
+**1.11.0 2022/11/22**
 
 - Improve the Gantt chart presentation
 

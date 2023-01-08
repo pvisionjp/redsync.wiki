@@ -1,3 +1,7 @@
+**1.12.0 2023/01/08**
+
+- Add the project bar on the Gantt chart
+
 **1.11.0 2022/11/22**
 
 - Improve the Gantt chart presentation (additional grid lines for dates)

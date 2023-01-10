@@ -1,3 +1,10 @@
+**1.12.1 2023/01/10**
+
+- Fixed [Defect #12](https://github.com/pvisionjp/redsync/issues/12)
+  - Incorrect relations displayed in the popup for a bar chart
+- Fixed [Defect #13](https://github.com/pvisionjp/redsync/issues/13)
+  - Delay of relation can be set to minus
+
 **1.12.0 2023/01/08**
 
 - Added the project bar on the Gantt chart

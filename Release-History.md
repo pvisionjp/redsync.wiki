@@ -1,3 +1,14 @@
+**1.12.2 2023/02/08**
+
+- Fixed [Defect *16](https://github.com/pvisionjp/redsync/issues/16)
+  - Gantt: When the exclude the closed issues is unmarked, the bar chart incorrectly displayed
+
+- Fixed [Defect *15](https://github.com/pvisionjp/redsync/issues/15)
+  - Gantt: Setting to include the closed issue not saved
+
+- Fixed [Defect *14](https://github.com/pvisionjp/redsync/issues/14)
+  - Gantt: When creating a new dependency, the initial delay is shorter by one day than the gap between two issues
+
 **1.12.1 2023/01/10**
 
 - Fixed [Defect #12](https://github.com/pvisionjp/redsync/issues/12)

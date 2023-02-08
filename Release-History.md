@@ -1,3 +1,8 @@
+**1.12.3 2023/02/08**
+
+- Fixed: [Defect #17](https://github.com/pvisionjp/redsync/issues/17)
+  - Gantt: Children of closed issue not displayed
+
 **1.12.2 2023/02/08**
 
 - Fixed [Defect #16](https://github.com/pvisionjp/redsync/issues/16)

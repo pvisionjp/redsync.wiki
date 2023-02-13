@@ -1,3 +1,7 @@
+**1.13.0 2023/02/13**
+
+- Supported the Gantt editing function
+
 **1.12.3 2023/02/08**
 
 - Fixed: [Defect #17](https://github.com/pvisionjp/redsync/issues/17)

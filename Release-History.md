@@ -4,9 +4,9 @@
   - Time report menu displayed in Japanese with en-us locale
 - Fixed: [Defect #19](https://github.com/pvisionjp/redsync/issues/19)
   - Redmine data section title displayed in Japanese with en-us locale
-- Fixed: [Defect #19](https://github.com/pvisionjp/redsync/issues/20)
+- Fixed: [Defect #20](https://github.com/pvisionjp/redsync/issues/20)
   - Title of settings window displayed Japanese with en-us locale
-- Fixed: [Defect #19](https://github.com/pvisionjp/redsync/issues/21)
+- Fixed: [Defect #21](https://github.com/pvisionjp/redsync/issues/21)
   - List menu for sorting by priority displayed in Japanese with en-us locale
 
 **1.13.0 2023/02/13**

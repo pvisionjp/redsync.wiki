@@ -1,9 +1,11 @@
+(Updated)
+
 Due to an unexpected behavior change on the Trello server, RedSync disappeared from the Board menu. (Other power-ups were experiencing the same problem.)
 
-[Details](https://github.com/pvisionjp/redsync/issues/22)
+According to the Trello team, this was caused by an issue in the Trello service and has been fixed.
 
-We have adapted to this change and released a fix.
+https://trello.status.atlassian.com/incidents/rss78hbhbf2c
 
-Please clear your browser's cache and reload Trello. Otherwise, you may need to wait up to one day before the browser clears it on expiration.
+Please clear your browser's cache and reload Trello.
 
 Sincerely, RedSync Developer

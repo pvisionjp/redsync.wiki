@@ -1,0 +1,1 @@
+Effective 2023/04/25, the subscription price has been revised from $8 to $5 per board and month.

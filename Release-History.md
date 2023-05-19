@@ -1,3 +1,7 @@
+**1.14.0 2023/05/20**
+- Supported grabbing a node of the issue tree on the Gantt chart
+- Display the Gantt menu on the board menu even if a user has not been authorized
+
 **1.13.2 2023/05/08**
 
 - Fixed: [Defect #23](https://github.com/pvisionjp/redsync/issues/23)

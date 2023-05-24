@@ -1,3 +1,7 @@
+**1.14.2 2023/05/24**
+
+- Fixed: [Defect #30](https://github.com/pvisionjp/redsync/issues/30)
+
 **1.14.1 2023/05/23**
 
 - Fixed: [Defect #29](https://github.com/pvisionjp/redsync/issues/29)

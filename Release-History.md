@@ -1,7 +1,7 @@
 **1.15.0 2023/06/02**
 
 - Fixed: [Defect #32](https://github.com/pvisionjp/redsync/issues/32)
-- Supported: [Enh #33](https://github.com/pvisionjp/redsync/issues/32)
+- Supported: [Enhancement #33](https://github.com/pvisionjp/redsync/issues/32)
 
 **1.14.2 2023/05/24**
 

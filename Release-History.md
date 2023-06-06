@@ -1,3 +1,11 @@
+**1.15.2 2023/06/07**
+
+- Fixed: [Defect #38](https://github.com/pvisionjp/redsync/issues/38)
+- Fixed: [Defect #39](https://github.com/pvisionjp/redsync/issues/39)
+- Fixed: [Defect #40](https://github.com/pvisionjp/redsync/issues/40)
+- Enhancement: Reduce the size of pluginData stored in a Card, so that the limitation on the number of links is now eased (around 50).
+
+
 **1.15.1 2023/06/04**
 
 - Fixed: [Defect #34](https://github.com/pvisionjp/redsync/issues/34)

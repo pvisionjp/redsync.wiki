@@ -1,1 +1,2 @@
+2023/06/09 Released [1.15.3](https://github.com/pvisionjp/redsync/wiki/Release-History)
 2023/06/07 Released [1.15.2](https://github.com/pvisionjp/redsync/wiki/Release-History)

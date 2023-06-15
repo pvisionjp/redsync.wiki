@@ -1,3 +1,9 @@
+**1.17.0 2023/06/15**
+
+- Supported: [Enhancement #43](https://github.com/pvisionjp/redsync/issues/43)
+- Supported: [Enhancement #44](https://github.com/pvisionjp/redsync/issues/44)
+- Minor UI refinements (Sync with Redmine)
+
 **1.16.0 2023/06/11**
 
 - Supported: [Enhancement #41](https://github.com/pvisionjp/redsync/issues/41)

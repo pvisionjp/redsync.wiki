@@ -1,3 +1,9 @@
+**1.18.0 2023/06/27**
+
+- Supported: Syncing of issues from subprojects
+    - Settings for Sync with Redmine provides three options, 1) Include subprojects, 2) Exclude subprojects, 3) Follow the Redmine settings
+    - Gantt chart shows the issues from subprojects under the main project (subprojects are not displayed on the Gantt chart)
+
 **1.17.0 2023/06/15**
 
 - Supported: [Enhancement #43](https://github.com/pvisionjp/redsync/issues/43)

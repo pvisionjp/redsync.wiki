@@ -1,3 +1,6 @@
+**1.18.1 2023/07/03**
+- [Defect #49](https://github.com/pvisionjp/redsync/issues/49)
+
 **1.18.0 2023/06/27**
 
 - Supported: Syncing of issues from subprojects
@@ -6,47 +9,47 @@
 
 **1.17.0 2023/06/15**
 
-- Supported: [Enhancement #43](https://github.com/pvisionjp/redsync/issues/43)
-- Supported: [Enhancement #44](https://github.com/pvisionjp/redsync/issues/44)
+- [Enhancement #43](https://github.com/pvisionjp/redsync/issues/43)
+- [Enhancement #44](https://github.com/pvisionjp/redsync/issues/44)
 - Minor UI refinements (Sync with Redmine)
 
 **1.16.0 2023/06/11**
 
-- Supported: [Enhancement #41](https://github.com/pvisionjp/redsync/issues/41)
+- [Enhancement #41](https://github.com/pvisionjp/redsync/issues/41)
 - Minor UI refinements (Sync with Redmine / Account Link)
 
 **1.15.3 2023/06/09**
 
-- Fixed: [Defect #42](https://github.com/pvisionjp/redsync/issues/42)
+- [Defect #42](https://github.com/pvisionjp/redsync/issues/42)
 
 **1.15.2 2023/06/07**
 
-- Fixed: [Defect #38](https://github.com/pvisionjp/redsync/issues/38)
-- Fixed: [Defect #39](https://github.com/pvisionjp/redsync/issues/39)
-- Fixed: [Defect #40](https://github.com/pvisionjp/redsync/issues/40)
+- [Defect #38](https://github.com/pvisionjp/redsync/issues/38)
+- [Defect #39](https://github.com/pvisionjp/redsync/issues/39)
+- [Defect #40](https://github.com/pvisionjp/redsync/issues/40)
 - Enhancement: Reduced the size of pluginData stored in a Card, so that the limitation on the number of links is now eased (around 50).
 
 
 **1.15.1 2023/06/04**
 
-- Fixed: [Defect #34](https://github.com/pvisionjp/redsync/issues/34)
-- Fixed: [Defect #35](https://github.com/pvisionjp/redsync/issues/35)
-- Fixed: [Defect #36](https://github.com/pvisionjp/redsync/issues/36)
-- Fixed: [Defect #37](https://github.com/pvisionjp/redsync/issues/37)
+- [Defect #34](https://github.com/pvisionjp/redsync/issues/34)
+- [Defect #35](https://github.com/pvisionjp/redsync/issues/35)
+- [Defect #36](https://github.com/pvisionjp/redsync/issues/36)
+- [Defect #37](https://github.com/pvisionjp/redsync/issues/37)
 
 
 **1.15.0 2023/06/02**
 
-- Fixed: [Defect #32](https://github.com/pvisionjp/redsync/issues/32)
-- Supported: [Enhancement #33](https://github.com/pvisionjp/redsync/issues/32)
+- [Defect #32](https://github.com/pvisionjp/redsync/issues/32)
+- [Enhancement #33](https://github.com/pvisionjp/redsync/issues/32)
 
 **1.14.2 2023/05/24**
 
-- Fixed: [Defect #30](https://github.com/pvisionjp/redsync/issues/30)
+- [Defect #30](https://github.com/pvisionjp/redsync/issues/30)
 
 **1.14.1 2023/05/23**
 
-- Fixed: [Defect #29](https://github.com/pvisionjp/redsync/issues/29)
+- [Defect #29](https://github.com/pvisionjp/redsync/issues/29)
 
 **1.14.0 2023/05/20**
 
@@ -55,21 +58,21 @@
 
 **1.13.2 2023/05/08**
 
-- Fixed: [Defect #23](https://github.com/pvisionjp/redsync/issues/23)
-- Fixed: [Defect #25](https://github.com/pvisionjp/redsync/issues/25)
-- Fixed: [Defect #26](https://github.com/pvisionjp/redsync/issues/26)
-- Fixed: [Defect #27](https://github.com/pvisionjp/redsync/issues/27)
-- Fixed: [Defect #28](https://github.com/pvisionjp/redsync/issues/28)
+- [Defect #23](https://github.com/pvisionjp/redsync/issues/23)
+- [Defect #25](https://github.com/pvisionjp/redsync/issues/25)
+- [Defect #26](https://github.com/pvisionjp/redsync/issues/26)
+- [Defect #27](https://github.com/pvisionjp/redsync/issues/27)
+- [Defect #28](https://github.com/pvisionjp/redsync/issues/28)
 
 **1.13.1 2023/02/14**
 
-- Fixed: [Defect #18](https://github.com/pvisionjp/redsync/issues/18)
+- [Defect #18](https://github.com/pvisionjp/redsync/issues/18)
   - Time report menu displayed in Japanese with en-us locale
-- Fixed: [Defect #19](https://github.com/pvisionjp/redsync/issues/19)
+- [Defect #19](https://github.com/pvisionjp/redsync/issues/19)
   - Redmine data section title displayed in Japanese with en-us locale
-- Fixed: [Defect #20](https://github.com/pvisionjp/redsync/issues/20)
+- [Defect #20](https://github.com/pvisionjp/redsync/issues/20)
   - Title of settings window displayed Japanese with en-us locale
-- Fixed: [Defect #21](https://github.com/pvisionjp/redsync/issues/21)
+- [Defect #21](https://github.com/pvisionjp/redsync/issues/21)
   - List menu for sorting by priority displayed in Japanese with en-us locale
 
 **1.13.0 2023/02/13**
@@ -78,25 +81,25 @@
 
 **1.12.3 2023/02/08**
 
-- Fixed: [Defect #17](https://github.com/pvisionjp/redsync/issues/17)
+- [Defect #17](https://github.com/pvisionjp/redsync/issues/17)
   - Gantt: Children of closed issue not displayed
 
 **1.12.2 2023/02/08**
 
-- Fixed [Defect #16](https://github.com/pvisionjp/redsync/issues/16)
+- [Defect #16](https://github.com/pvisionjp/redsync/issues/16)
   - Gantt: When the exclude the closed issues is unmarked, the bar chart incorrectly displayed
 
-- Fixed [Defect #15](https://github.com/pvisionjp/redsync/issues/15)
+- [Defect #15](https://github.com/pvisionjp/redsync/issues/15)
   - Gantt: Setting to include the closed issue not saved
 
-- Fixed [Defect #14](https://github.com/pvisionjp/redsync/issues/14)
+- [Defect #14](https://github.com/pvisionjp/redsync/issues/14)
   - Gantt: When creating a new dependency, the initial delay is shorter by one day than the gap between two issues
 
 **1.12.1 2023/01/10**
 
-- Fixed [Defect #12](https://github.com/pvisionjp/redsync/issues/12)
+- [Defect #12](https://github.com/pvisionjp/redsync/issues/12)
   - Incorrect relations displayed in the popup for a bar chart
-- Fixed [Defect #13](https://github.com/pvisionjp/redsync/issues/13)
+- [Defect #13](https://github.com/pvisionjp/redsync/issues/13)
   - Delay of relation can be set to minus
 
 **1.12.0 2023/01/08**
@@ -117,25 +120,25 @@
 
 **1.9.2 2022/11/08**
 
-- Fixed [Defect #11](https://github.com/pvisionjp/redsync/issues/11)
+- [Defect #11](https://github.com/pvisionjp/redsync/issues/11)
   - Popover not displayed on Gantt bars
 
 **1.9.1 2022/11/07**
 
-- Fixed [Defect #10](https://github.com/pvisionjp/redsync/issues/10)
+- [Defect #10](https://github.com/pvisionjp/redsync/issues/10)
   - Wrong Presentation of the Gantt Chart
 
 **1.9.0 2022/11/07**
 
-- Fixed [Defect #9](https://github.com/pvisionjp/redsync/issues/9)
+- [Defect #9](https://github.com/pvisionjp/redsync/issues/9)
   - Board menu for Gantt is not displayed for the user other than the Admin user
-- Fixed [Defect #8](https://github.com/pvisionjp/redsync/issues/8)
+- [Defect #8](https://github.com/pvisionjp/redsync/issues/8)
   - Board menus displayed in the browser's locale
 
 **1.8.0 2022/11/03**
 
 - Supported Gantt chart display
-- Fixed [Defect #7](https://github.com/pvisionjp/redsync/issues/7)
+- [Defect #7](https://github.com/pvisionjp/redsync/issues/7)
   - Unable Sync CustomFields from Trello to Redmine
 
 **1.7.0 2022/09/26**
@@ -155,18 +158,18 @@
 
 - Supported the time reporting from a card
 
-- Fixed [Defect #4](https://github.com/pvisionjp/redsync/issues/4)
+- [Defect #4](https://github.com/pvisionjp/redsync/issues/4)
   - Disabled the custom fields for objects other than issues
 
-- Fixed [Defect #5](https://github.com/pvisionjp/redsync/issues/5)
+- [Defect #5](https://github.com/pvisionjp/redsync/issues/5)
   - Updated the user guide to asking users not to select custom fields that are not assigned to the current project
 
-- Fixed [Defect #6](https://github.com/pvisionjp/redsync/issues/6)
+- [Defect #6](https://github.com/pvisionjp/redsync/issues/6)
   - Sync custom field from Redmine to Trell even when JSONP enabled
 
 **1.3.1 2022/08/18**
 
-- Fixed [Defect #3](https://github.com/pvisionjp/redsync/issues/3)
+- [Defect #3](https://github.com/pvisionjp/redsync/issues/3)
   - Archive the card for the deleted Issue or move it to the list for archive
 
 **1.3.0 2022/08/13**
@@ -182,7 +185,7 @@ Supported the List sorting by Issue's priority
 
 **1.2.1 2022/08/08**
 
-- Fixed [Defect #2](https://github.com/pvisionjp/redsync/issues/2#issue-1331020491)
+- [Defect #2](https://github.com/pvisionjp/redsync/issues/2#issue-1331020491)
   - Disable the Custom Fields Syncing from Trello to Redmine in the Advanced Setting screen when JsonP enabled
 
 **1.2.0 2022/08/07**

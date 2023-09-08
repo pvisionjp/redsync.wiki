@@ -1,3 +1,12 @@
+**1.21.0 2023/09/09**
+
+- [Enhancement #51](https://github.com/pvisionjp/redsync/issues/51)
+- [Defect #50](https://github.com/pvisionjp/redsync/issues/50)
+- [Defect #52](https://github.com/pvisionjp/redsync/issues/52)
+- [Defect #54](https://github.com/pvisionjp/redsync/issues/54)
+- [Defect #55](https://github.com/pvisionjp/redsync/issues/55)
+
+
 **1.20.0 2023/07/10**
 
 - [Enhancement #48](https://github.com/pvisionjp/redsync/issues/48)

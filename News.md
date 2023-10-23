@@ -1,3 +1,11 @@
+2023/10/23 Released [1.22.1](https://github.com/pvisionjp/redsync/wiki/Release-History)
+
+2023/10/23 Released [1.22.0](https://github.com/pvisionjp/redsync/wiki/Release-History)
+
+2023/10/13 Released [1.21.3](https://github.com/pvisionjp/redsync/wiki/Release-History)
+
+2023/09/11 Released [1.21.2](https://github.com/pvisionjp/redsync/wiki/Release-History)
+
 2023/09/09 Released [1.21.1](https://github.com/pvisionjp/redsync/wiki/Release-History)
 
 2023/07/10 Released [1.20.0](https://github.com/pvisionjp/redsync/wiki/Release-History)

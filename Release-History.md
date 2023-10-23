@@ -1,3 +1,6 @@
+**1.22.1 2023/10/23**
+- Added the link to the Admin help page on the Settings page.
+
 **1.22.0 2023/10/23**
 
 - [Enhancement #61](https://github.com/pvisionjp/redsync/issues/61)

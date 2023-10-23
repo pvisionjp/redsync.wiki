@@ -1,3 +1,10 @@
+**1.22.0 2023/10/23**
+
+- [Enhancement #61](https://github.com/pvisionjp/redsync/issues/61)
+
+  Supported the Personal Plan, which enables the full functions without fee when the number of board members is one.
+
+
 **1.21.3 2023/10/13**
 
 - [Defect #60](https://github.com/pvisionjp/redsync/issues/60)
@@ -34,7 +41,7 @@
 **1.18.0 2023/06/27**
 
 - Supported: Syncing of issues from subprojects
-    - Settings for Sync with Redmine provides three options, 1) Include subprojects, 2) Exclude subprojects, 3) Follow the Redmine settings
+    - Settings for Sync with Redmine provides three options: 1) Include subprojects, 2) Exclude subprojects, 3) Follow the Redmine settings
     - Gantt chart shows the issues from subprojects under the main project (subprojects are not displayed on the Gantt chart)
 
 **1.17.0 2023/06/15**

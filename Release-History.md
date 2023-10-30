@@ -1,3 +1,7 @@
+**1.22.2 2023/10/30**
+- Changed icons for the better visualization
+- Fixed the error message for Sync with Redmine when the user did not save the settings.
+
 **1.22.1 2023/10/23**
 - Added the link to the Admin help page on the Settings page.
 

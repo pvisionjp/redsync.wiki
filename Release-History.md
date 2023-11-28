@@ -1,6 +1,6 @@
 **1.23.0 2023/11/28**
 - Removed the limitation on the number of child issues to sync.
-- Fixed the problem that the execute button on the Sync to Redmine panel did not respond when it was hit immediately when the panel was displayed.
+- Fixed the problem that the Start Sync button on the Sync with Redmine panel did not respond when it was hit immediately after the panel was displayed.
 
 **1.22.2 2023/10/30**
 - Changed icons for the better visualization

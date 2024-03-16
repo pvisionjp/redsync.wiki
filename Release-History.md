@@ -1,3 +1,7 @@
+**1.23.1 2024/03/16**
+- Fixed the error that the sync failed when the timezone had a minus offset.
+- Fixed the error that the Cancel of sync operation showed an incorrect message (Unknown Error).
+
 **1.23.0 2023/11/28**
 - Removed the limitation on the number of child issues to sync.
 - Fixed the problem that the Start Sync button on the Sync with Redmine panel did not respond when it was hit immediately after the panel was displayed.

@@ -1,3 +1,11 @@
+**1.23.2 2025/04/28**
+- Changed to post events to CloudWatch for statistical analysis
+ - board ID
+ - member ID
+ - IP address
+
+_Note: Both the board ID and the member ID are Trello's internal IDs and do not include personal information._
+
 **1.23.1 2024/03/16**
 - Fixed the error that the sync failed when the timezone had a minus offset.
 - Fixed the error that the Cancel of sync operation showed an incorrect message (Unknown Error).

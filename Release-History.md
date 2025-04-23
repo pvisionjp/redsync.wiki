@@ -1,5 +1,5 @@
 **1.23.2 2025/04/28**
-- Changed to post events to CloudWatch for statistical analysis
+- Changed to log events to CloudWatch for statistical analysis
   - board ID
   - member ID
   - IP address

@@ -1,4 +1,5 @@
-**1.23.2 2025/04/28**
+**1.24.0 2025/04/28**
+- All functions are available for free (no Pro license anymore).
 - Changed to log events to CloudWatch for statistical analysis
   - board ID
   - member ID

@@ -2,7 +2,7 @@ All functions are now available at no charge.
 
 The Pro version has been decommissioned.
 
-We appreciate your buying me a coffee to continue the development and maintenance.
+We appreciate your buying us a coffee to continue the development and maintenance.
 [BuyMeACoffee](https://buymeacoffee.com/pvision.redsync)
 
 **Japanese:**

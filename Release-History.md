@@ -1,3 +1,6 @@
+**1.24.1 2025/05/20**
+- Fixed the error that the date and bar views did not scroll synchronously.(See [here](https://github.com/pvisionjp/redsync/issues/70))
+
 **1.24.0 2025/04/23**
 - All functions are available for free (no Pro license anymore).
 - Changed to log events to CloudWatch for statistical analysis

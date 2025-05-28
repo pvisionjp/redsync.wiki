@@ -1,5 +1,5 @@
 **1.24.2 2025/05/29**
-- Fixed the error that react-bootstrap could not be found (404) on the CDN. (See [here](https://github.com/pvisionjp/redsync/issues/71))
+- Fixed the error that the RedSync section on the card showed nothing, and react-bootstrap could not be found (404) on the CDN. (See [here](https://github.com/pvisionjp/redsync/issues/71))
 
 **1.24.1 2025/05/20**
 - Fixed the error that the date and bar views did not scroll synchronously.(See [here](https://github.com/pvisionjp/redsync/issues/70))

@@ -1,3 +1,10 @@
+**1.24.3 2025/05/31**
+- Updated to log more detailed tags.
+  - card-wo-issue
+  - proxy
+
+CDN loading errors are also detected.
+
 **1.24.2 2025/05/29**
 - Fixed the error that the RedSync section on the card showed nothing, and react-bootstrap could not be found (404) on the CDN. (See [here](https://github.com/pvisionjp/redsync/issues/71))
 

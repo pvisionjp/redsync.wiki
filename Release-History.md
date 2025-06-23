@@ -1,3 +1,6 @@
+**1.24.4 2025/06/24**
+- Updated to load the latest version of react-bootstrap from CDN.
+
 **1.24.3 2025/05/31**
 - Updated to log more detailed tags.
   - card-wo-issue

@@ -1,5 +1,6 @@
 **1.24.4 2025/06/24**
 - Updated to load the latest version of react-bootstrap from CDN.
+- Updated the error message for network error to guide enabling "access via proxy" option.
 
 **1.24.3 2025/05/31**
 - Updated to log more detailed tags.

@@ -1,6 +1,9 @@
+**1.24.5 2025/06/26**
+- Fixed minor message typo.
+
 **1.24.4 2025/06/24**
 - Updated to load the latest version of react-bootstrap from CDN.
-- Updated the error message for network error to guide enabling "access via proxy" option.
+- Updated the error message for network error to guide enabling the "access via proxy" option.
 
 **1.24.3 2025/05/31**
 - Updated to log more detailed tags.
@@ -34,7 +37,7 @@ CDN loading errors are also detected.
 - Fixed the problem that the Start Sync button on the Sync with Redmine panel did not respond when it was hit immediately after the panel was displayed.
 
 **1.22.2 2023/10/30**
-- Changed icons for the better visualization
+- Changed icons for better visualization
 - Fixed the error message for Sync with Redmine when the user is not the same person who saved the settings.
 
 **1.22.1 2023/10/23**
@@ -44,7 +47,7 @@ CDN loading errors are also detected.
 
 - [Enhancement #61](https://github.com/pvisionjp/redsync/issues/61)
 
-  Supported the Personal Plan, which enables the full functions without fee when the number of board members is one.
+  Supported the Personal Plan, which enables full functions without a fee when the number of board members is one.
 
 
 **1.21.3 2023/10/13**
@@ -150,7 +153,7 @@ CDN loading errors are also detected.
 - [Defect #19](https://github.com/pvisionjp/redsync/issues/19)
   - Redmine data section title displayed in Japanese with en-us locale
 - [Defect #20](https://github.com/pvisionjp/redsync/issues/20)
-  - Title of settings window displayed Japanese with en-us locale
+  - Title of settings window displayed in Japanese with en-us locale
 - [Defect #21](https://github.com/pvisionjp/redsync/issues/21)
   - List menu for sorting by priority displayed in Japanese with en-us locale
 
@@ -161,12 +164,12 @@ CDN loading errors are also detected.
 **1.12.3 2023/02/08**
 
 - [Defect #17](https://github.com/pvisionjp/redsync/issues/17)
-  - Gantt: Children of closed issue not displayed
+  - Gantt: Children of closed issues are not displayed
 
 **1.12.2 2023/02/08**
 
 - [Defect #16](https://github.com/pvisionjp/redsync/issues/16)
-  - Gantt: When the exclude the closed issues is unmarked, the bar chart incorrectly displayed
+  - Gantt: When the exclude the closed issues is unmarked, the bar chart is incorrectly displayed
 
 - [Defect #15](https://github.com/pvisionjp/redsync/issues/15)
   - Gantt: Setting to include the closed issue not saved
@@ -177,7 +180,7 @@ CDN loading errors are also detected.
 **1.12.1 2023/01/10**
 
 - [Defect #12](https://github.com/pvisionjp/redsync/issues/12)
-  - Incorrect relations displayed in the popup for a bar chart
+  - Incorrect relations are displayed in the popup for a bar chart
 - [Defect #13](https://github.com/pvisionjp/redsync/issues/13)
   - Delay of relation can be set to minus
 
@@ -191,7 +194,7 @@ CDN loading errors are also detected.
 
 **1.10.1 2022/11/11**
 
-- Added more security protection (re-build only)
+- Added more security protection (rebuild only)
 
 **1.10.0 2022/11/10**
 
@@ -210,15 +213,15 @@ CDN loading errors are also detected.
 **1.9.0 2022/11/07**
 
 - [Defect #9](https://github.com/pvisionjp/redsync/issues/9)
-  - Board menu for Gantt is not displayed for the user other than the Admin user
+  - Board menu for Gantt is not displayed for a user other than the Admin user
 - [Defect #8](https://github.com/pvisionjp/redsync/issues/8)
-  - Board menus displayed in the browser's locale
+  - Board menus are displayed in the browser's locale
 
 **1.8.0 2022/11/03**
 
 - Supported Gantt chart display
 - [Defect #7](https://github.com/pvisionjp/redsync/issues/7)
-  - Unable Sync CustomFields from Trello to Redmine
+  - Unable to Sync CustomFields from Trello to Redmine
 
 **1.7.0 2022/09/26**
 
@@ -227,7 +230,7 @@ CDN loading errors are also detected.
 
 **1.6.0 2022/09/19**
 
-- Supported including Issue ID to Card's title.
+- Supported including Issue ID in the Card's title.
 
 **1.5.0 2022/09/17**
 
@@ -241,10 +244,10 @@ CDN loading errors are also detected.
   - Disabled the custom fields for objects other than issues
 
 - [Defect #5](https://github.com/pvisionjp/redsync/issues/5)
-  - Updated the user guide to asking users not to select custom fields that are not assigned to the current project
+  - Updated the user guide to ask users not to select custom fields that are not assigned to the current project
 
 - [Defect #6](https://github.com/pvisionjp/redsync/issues/6)
-  - Sync custom field from Redmine to Trell even when JSONP enabled
+  - Sync custom field from Redmine to Trell, even when JSONPis  enabled
 
 **1.3.1 2022/08/18**
 
@@ -265,12 +268,12 @@ Supported the List sorting by Issue's priority
 **1.2.1 2022/08/08**
 
 - [Defect #2](https://github.com/pvisionjp/redsync/issues/2#issue-1331020491)
-  - Disable the Custom Fields Syncing from Trello to Redmine in the Advanced Setting screen when JsonP enabled
+  - Disable the Custom Fields Syncing from Trello to Redmine in the Advanced Settings screen when JsonP enabled
 
 **1.2.0 2022/08/07**
 
 - Supported access to Redmine without CORS
-  - Use JsonP API
+  - Use JSONP API
   - Only Redmine to Trello syncing
 
 **1.1.0 2022/08/03**

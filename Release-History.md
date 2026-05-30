@@ -1,3 +1,6 @@
+**1.25.0 2026/05/31**
+- Supported the dark mode
+
 **1.24.5 2025/06/26**
 - Fixed minor message typo.
 

@@ -1,3 +1,6 @@
+**1.25.1 2026/06/01**
+- Fixed the creation of a new issue failing in the Gantt chart when a proxy connection was used.
+
 **1.25.0 2026/05/31**
 - Supported the dark mode
 

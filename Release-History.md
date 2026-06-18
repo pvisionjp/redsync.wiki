@@ -1,3 +1,6 @@
+**1.25.2 2026/06/19**
+- Updated to log the stack trace to CloudWatch.
+
 **1.25.1 2026/06/01**
 - Fixed the creation of a new issue failing in the Gantt chart when a proxy connection was used.
 

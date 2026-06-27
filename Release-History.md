@@ -1,3 +1,6 @@
+**1.25.3 2026/06/28**
+- Updated to refine error handling and remove the trailing slash of the Redmine URL in the settings.
+
 **1.25.2 2026/06/19**
 - Updated to log the stack trace to CloudWatch.
 

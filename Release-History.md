@@ -1,5 +1,8 @@
+**1.25.4 2026/08/17**
+- Fixed that the Redmine URL cannot be entered with a backslash 'https://'.
+
 **1.25.3 2026/06/28**
-- Updated to refine error handling and remove the trailing slash of the Redmine URL in the settings.
+- Updated to refine error handling and remove the trailing slash from the Redmine URL in the settings.
 
 **1.25.2 2026/06/19**
 - Updated to log the stack trace to CloudWatch.
@@ -8,10 +11,10 @@
 - Fixed the creation of a new issue failing in the Gantt chart when a proxy connection was used.
 
 **1.25.0 2026/05/31**
-- Supported the dark mode
+- Supported dark mode
 
 **1.24.5 2025/06/26**
-- Fixed minor message typo.
+- Fixed a minor message typo.
 
 **1.24.4 2025/06/24**
 - Updated to load the latest version of react-bootstrap from CDN.

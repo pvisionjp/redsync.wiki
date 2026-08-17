@@ -1,5 +1,8 @@
+**1.25.5 2026/08/17**
+- Fixed that the multiple errors were reported when the power-up was disabled.
+
 **1.25.4 2026/08/17**
-- Fixed that the Redmine URL cannot be entered with a backslash 'https://'.
+- Fixed an issue where the Redmine URL could not be entered with a backslash 'https://'.
 
 **1.25.3 2026/06/28**
 - Updated to refine error handling and remove the trailing slash from the Redmine URL in the settings.

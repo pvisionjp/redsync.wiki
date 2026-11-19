@@ -1,5 +1,8 @@
+**1.25.6 2026/11/20**
+- Improved the performance of the Gantt chart.
+
 **1.25.5 2026/08/17**
-- Fixed that the multiple errors were reported when the power-up was disabled.
+- Fixed an issue where multiple errors were reported when the power-up was disabled.
 
 **1.25.4 2026/08/17**
 - Fixed an issue where the Redmine URL could not be entered with a backslash 'https://'.

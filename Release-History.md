@@ -1,3 +1,6 @@
+**1.25.7 2026/11/22**
+- Improved the performance of the Gantt chart.
+
 **1.25.6 2026/11/20**
 - Improved the performance of the Gantt chart.
 

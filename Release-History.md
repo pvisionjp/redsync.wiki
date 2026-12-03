@@ -1,5 +1,6 @@
-**1.25.8 2026/12/03**
+**1.25.9 2026/12/03**
 - Improved the dependency line drawing on the Gantt chart.
+- Improved menu appearance on the Gantt chart.
 
 **1.25.7 2026/11/22**
 - Improved the performance of the Gantt chart.
